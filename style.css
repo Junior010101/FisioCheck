@@ -1,0 +1,116 @@
+/* Reset básico para evitar margens indesejadas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f7f5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Menus e Cabeçalhos (#4F7D63) */
+.cabecalho {
+    background-color: #4F7D63;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+.cabecalho h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.cabecalho p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Centralização do conteúdo principal */
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Fundo de sessão / Card (#C5D6CB) */
+.card-login {
+    background-color: #C5D6CB;
+    padding: 35px 30px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-login h2 {
+    color: #2c4738;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.card-login p {
+    color: #333333;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Estilização do formulário */
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #2c4738;
+}
+
+.campo input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #4F7D63;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.campo input:focus {
+    outline: none;
+    border: 2px solid #4F7D63;
+}
+
+/* Botões e Elementos correlacionados (#D9A826) */
+.btn-entrar {
+    width: 100%;
+    padding: 12px;
+    background-color: #D9A826;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-entrar:hover {
+    background-color: #c2951f; /* Tom levemente mais escuro ao passar o mouse */
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #4F7D63;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+}
