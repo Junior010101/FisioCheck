@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FisioCheck - Cadastrar Novo Paciente</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="header-conteudo">
+            <div>
+                <h1>FisioCheck</h1>
+                <p>Triagem - Fisioterapia</p>
+            </div>
+            <div class="acoes-header">
+                <a href="inicio.html" class="btn-voltar">Voltar ao Início</a>
+                <a href="index.html" class="btn-sair">Sair</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container-formulario">
+        <div class="topo-formulario">
+            <h2>Ficha de Triagem - Novo Paciente</h2>
+            <p>Preencha as informações clínicas abaixo para registrar a avaliação inicial.</p>
+        </div>
+
+        <form action="pacientes.html" method="GET" class="form-triagem">
+
+            <fieldset class="bloco-ficha">
+                <legend>1. Identificação</legend>
+
+                <div class="campo">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Nome completo do paciente" required>
+                </div>
+
+                <div class="linha-dupla">
+                    <div class="campo">
+                        <label for="idade">Idade:</label>
+                        <input type="number" id="idade" name="idade" min="0" max="120" placeholder="Ex: 34" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="sexo">Sexo:</label>
+                        <select id="sexo" name="sexo" required>
+                            <option value="">Selecione...</option>
+                            <option value="feminino">Feminino</option>
+                            <option value="masculino">Masculino</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="linha-dupla">
+                    <div class="campo">
+                        <label for="profissao">Profissão:</label>
+                        <input type="text" id="profissao" name="profissao" placeholder="Ex: Professor, Motorista">
+                    </div>
+
+                    <div class="campo">
+                        <label for="contato">Contato (Telefone / WhatsApp):</label>
+                        <input type="tel" id="contato" name="contato" placeholder="(81) 99999-9999" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset class="bloco-ficha">
+                <legend>2. Queixa Principal</legend>
+
+                <div class="campo">
+                    <label for="queixa">Motivo pelo qual o paciente procurou atendimento:</label>
+                    <textarea id="queixa" name="queixa" rows="3" placeholder="Descreva com as palavras do paciente o motivo principal da consulta..." required></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset class="bloco-ficha">
+                <legend>3. História da Doença Atual (HDA)</legend>
+
+                <div class="linha-dupla">
+                    <div class="campo">
+                        <label for="inicio_sintomas">Quando começou:</label>
+                        <input type="text" id="inicio_sintomas" name="inicio_sintomas" placeholder="Ex: Há 3 semanas, após queda">
+                    </div>
+
+                    <div class="campo">
+                        <label for="localizacao_dor">Localização da dor:</label>
+                        <input type="text" id="localizacao_dor" name="localizacao_dor" placeholder="Ex: Região lombar, ombro direito">
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="intensidade_dor">Intensidade da dor (0 = sem dor | 10 = dor máxima):</label>
+                    <select id="intensidade_dor" name="intensidade_dor">
+                        <option value="">Selecione o nível de dor...</option>
+                        <option value="0">0 - Sem dor</option>
+                        <option value="1">1 - Muito leve</option>
+                        <option value="2">2 - Leve</option>
+                        <option value="3">3 - Leve a moderada</option>
+                        <option value="4">4 - Moderada</option>
+                        <option value="5">5 - Moderada</option>
+                        <option value="6">6 - Moderada a forte</option>
+                        <option value="7">7 - Forte</option>
+                        <option value="8">8 - Muito forte</option>
+                        <option value="9">9 - Intensa</option>
+                        <option value="10">10 - Insuportável</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="sintomas">Sintomas associados e características:</label>
+                    <textarea id="sintomas" name="sintomas" rows="3" placeholder="Ex: Formigamento, pontada, piora ao ficar muito tempo sentado..."></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset class="bloco-ficha">
+                <legend>4. Histórico de Saúde</legend>
+
+                <div class="campo">
+                    <label for="doencas_anteriores">Doenças anteriores ou crônicas:</label>
+                    <textarea id="doencas_anteriores" name="doencas_anteriores" rows="2" placeholder="Ex: Hipertensão, diabetes, hérnia de disco..."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label for="cirurgias_lesoes">Cirurgias e lesões prévias:</label>
+                    <textarea id="cirurgias_lesoes" name="cirurgias_lesoes" rows="2" placeholder="Ex: Cirurgia no joelho direito em 2022, entorse de tornozelo..."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label for="medicamentos">Medicamentos em uso:</label>
+                    <input type="text" id="medicamentos" name="medicamentos" placeholder="Ex: Losartana, analgésicos, ou 'Nenhum'">
+                </div>
+            </fieldset>
+
+            <fieldset class="bloco-ficha">
+                <legend>5. Histórico Familiar</legend>
+
+                <div class="campo">
+                    <label for="historico_familiar">Doenças presentes na família:</label>
+                    <textarea id="historico_familiar" name="historico_familiar" rows="2" placeholder="Ex: Histórico de problemas cardíacos, artrite, osteoporose..."></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset class="bloco-ficha">
+                <legend>6. Hábitos de Vida</legend>
+
+                <div class="linha-dupla">
+                    <div class="campo">
+                        <label for="atividade_fisica">Prática de atividades físicas:</label>
+                        <input type="text" id="atividade_fisica" name="atividade_fisica" placeholder="Ex: Caminhada 3x por semana, sedentário">
+                    </div>
+
+                    <div class="campo">
+                        <label for="sono">Qualidade do sono:</label>
+                        <input type="text" id="sono" name="sono" placeholder="Ex: 7h por noite, acorda com dor">
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="rotina">Rotina diária e trabalho:</label>
+                    <textarea id="rotina" name="rotina" rows="2" placeholder="Ex: Trabalha 8h sentado em frente ao computador, carrega peso..."></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset class="bloco-ficha">
+                <legend>7. Objetivos do Paciente</legend>
+
+                <div class="campo">
+                    <label for="objetivos">O que espera alcançar com a fisioterapia:</label>
+                    <textarea id="objetivos" name="objetivos" rows="3" placeholder="Ex: Aliviar a dor lombar, voltar a correr, melhorar mobilidade..." required></textarea>
+                </div>
+            </fieldset>
+            <div class="botoes-formulario">
+                <a href="inicio.html" class="btn-cancelar">Cancelar</a>
+                <button type="submit" class="btn-salvar">Salvar Cadastro</button>
+            </div>
+        </form>
+    </main>
+    <footer class="rodape">
+        <p>&copy; 2026 FisioCheck - Clínica Escola de Fisioterapia</p>
+    </footer>
+</body>
+</html>
