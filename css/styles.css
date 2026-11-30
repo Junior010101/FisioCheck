@@ -1,0 +1,74 @@
+:root {
+  --fc-verde: #4f7d63;
+  --fc-verde-escuro: #2c4738;
+  --fc-verde-claro: #c5d6cb;
+  --fc-verde-hover: #b5cbbd;
+  --fc-destaque: #d9a826;
+  --fc-destaque-hover: #c2951f;
+  --fc-bg: #f4f7f5;
+  --fc-branco: #ffffff;
+  --fc-texto: #222222;
+  --fc-muted: #555555;
+  --fc-borda: 6px;
+}
+
+body {
+  background-color: var(--fc-bg);
+  color: var(--fc-texto);
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.bg-fc-verde {
+  background-color: var(--fc-verde);
+  color: var(--fc-branco);
+}
+
+.text-fc-escuro {
+  color: var(--fc-verde-escuro);
+}
+
+.card-fc {
+  background-color: var(--fc-verde-claro);
+  border: 0;
+  border-radius: var(--fc-borda);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card-fc-ficha {
+  border-left: 6px solid var(--fc-verde);
+}
+
+.card-fc-opcao {
+  border-bottom: 6px solid var(--fc-destaque);
+  transition:
+    transform 0.2s,
+    background-color 0.3s;
+}
+
+.card-fc-opcao:hover {
+  transform: translateY(-5px);
+  background-color: var(--fc-verde-hover);
+}
+
+.btn-fc-destaque {
+  background-color: var(--fc-destaque);
+  border-color: var(--fc-destaque);
+  color: var(--fc-branco);
+  font-weight: bold;
+}
+
+.btn-fc-destaque:hover,
+.btn-fc-destaque:focus {
+  background-color: var(--fc-destaque-hover);
+  border-color: var(--fc-destaque-hover);
+  color: var(--fc-branco);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--fc-verde);
+  box-shadow: 0 0 0 0.2rem rgba(79, 125, 99, 0.25);
+}
